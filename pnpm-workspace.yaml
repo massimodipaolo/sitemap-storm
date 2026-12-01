@@ -1,0 +1,2 @@
+minimumReleaseAgeExclude:
+  - '@websolutespa/scanboard@0.3.0'

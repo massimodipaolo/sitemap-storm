@@ -1,0 +1,16 @@
+{
+  "$schema": "./node_modules/@websolutespa/scanboard/config.schema.json",
+  "dataDir": ".scanboard",
+  "projects": [
+    {
+      "type": "node",
+      "path": "."
+    }
+  ],
+  "checks": [
+    "audit",
+    "secrets",
+    "semgrep",
+    "codeql"
+  ]
+}

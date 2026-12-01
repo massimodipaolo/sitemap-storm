@@ -60,3 +60,6 @@ bower_components
 dist/
 build/
 out/
+
+# scanboard: scanner output (databases, reports)
+/.scanboard/
